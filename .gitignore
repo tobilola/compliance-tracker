@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.Python
+venv/
+env/
+.env
+*.db
+*.sqlite
+.pytest_cache/
+.coverage
+htmlcov/
+app/ml/models/*.pkl
+app/ml/models/*.joblib
+documents/
+.DS_Store
